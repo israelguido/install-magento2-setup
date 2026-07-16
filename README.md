@@ -19,7 +19,7 @@ Instala e configura:
 ## Uso rápido
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<SEU_USUARIO>/<SEU_REPO>/main/install-magento2-deps.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/israelguido/install-magento2-setup/main/install-magento2-deps.sh -o install.sh
 chmod +x install.sh
 sudo ./install.sh \
   --domain loja.exemplo.com \
